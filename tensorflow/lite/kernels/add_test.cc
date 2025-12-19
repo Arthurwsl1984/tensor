@@ -127,7 +127,7 @@ class QuantizedAddOpModel : public BaseAddOpModel {
 template <typename T>
 float GetTolerance(float min, float max) {
   float kQuantizedStep =
-      2.0 * (max - min) /
+      2.f * (max - min) /
       (std::numeric_limits<T>::max() - std::numeric_limits<T>::min());
   return kQuantizedStep;
 }
