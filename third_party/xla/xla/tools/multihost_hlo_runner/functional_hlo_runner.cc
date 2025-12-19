@@ -1050,6 +1050,7 @@ absl::StatusOr<CompileOptions> CreateCompileOptions(
   build_options.set_num_partitions(replicas_and_partitions.partitions);
   build_options.set_process_index(task_id);
   build_options.set_process_count(num_nodes);
+  LOG(INFO) << "CreateCompileOptions: set process_count to " << num_nodes;
   build_options.set_key_value_store(kv_store);
   if (raw_options.spmd_mode == SpmdMode::kUseSpmdPartitioning ||
       raw_options.spmd_mode == SpmdMode::kUseShardyPartitioning) {

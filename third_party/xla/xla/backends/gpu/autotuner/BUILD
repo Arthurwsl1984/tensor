@@ -609,6 +609,7 @@ cc_library(
         "//xla/backends/autotuner:codegen_backend",
         "//xla/hlo/pass:hlo_pass_pipeline",
         "//xla/service:compiler",
+        "//xla/service/gpu/transforms:cudnn_fusion_compiler",
         "//xla/service/gpu/transforms:dot_algorithm_rewriter",
         "//xla/service/gpu/transforms:gemm_rewriter",
         "//xla/service/gpu/transforms:scaled_dot_rewriter",
